@@ -1,0 +1,1694 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_2d68168b234f9fbf4f5e9d5781822787 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+     <div style="position: fixed; bottom: 50px; left: 50px; width: 130px; height: 100px;
+     border:2px solid grey; z-index:9999; font-size:14px; background-color:white; padding: 10px;">
+     <b>Legenda:</b><br>
+     <span style="color:blue">●</span> KALOG<br>
+     <span style="color:red">●</span> RAILINK<br>
+     <span style="color:green">●</span> KAPM
+     </div>
+     
+    
+            <div class="folium-map" id="map_2d68168b234f9fbf4f5e9d5781822787" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_2d68168b234f9fbf4f5e9d5781822787 = L.map(
+                "map_2d68168b234f9fbf4f5e9d5781822787",
+                {
+                    center: [-2.5489, 118.0149],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9d53fb081a8d1b0bad16afc2d557fa4f = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9d53fb081a8d1b0bad16afc2d557fa4f.addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var marker_b5b31bd6a7fb706d7ba3102d1d59c723 = L.marker(
+                [-7.3512, 112.7447],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_bb328722e0a14e0ea8654d9a6d4f0289 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_61bb32bc1f808987937548bbb03aba3f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ae9caeb012734fd56411b1e54f4627e6 = $(`<div id="html_ae9caeb012734fd56411b1e54f4627e6" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Mitra Keluarga Waru</h4>         <hr>         <b>Kota:</b> SURABAYA<br>         <b>Kec:</b> Waru<br>         <b>Jarak:</b> 7,1 KM<br>         <b>PT:</b> <span style="color:blue; font-weight:bold">KALOG</span>     </div>     </div>`)[0];
+                popup_61bb32bc1f808987937548bbb03aba3f.setContent(html_ae9caeb012734fd56411b1e54f4627e6);
+            
+        
+
+        marker_b5b31bd6a7fb706d7ba3102d1d59c723.bindPopup(popup_61bb32bc1f808987937548bbb03aba3f)
+        ;
+
+        
+    
+    
+            marker_b5b31bd6a7fb706d7ba3102d1d59c723.bindTooltip(
+                `<div>
+                     RS Mitra Keluarga Waru (KALOG)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b5b31bd6a7fb706d7ba3102d1d59c723.setIcon(icon_bb328722e0a14e0ea8654d9a6d4f0289);
+            
+    
+            var marker_5cefe03a08f02ca68716c126629c34bb = L.marker(
+                [-6.3953, 106.8182],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_db7a898cc9d2ca2f850e34d05a4d44d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ac49853c923b88878aa66d338c4b46e3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_be3a3a7d80f7eadd1135c6c748b30930 = $(`<div id="html_be3a3a7d80f7eadd1135c6c748b30930" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Mitra Keluarga Depok</h4>         <hr>         <b>Kota:</b> JAKARTA (DEPOK)<br>         <b>Kec:</b> Pancoran Mas<br>         <b>Jarak:</b> 5,9 KM<br>         <b>PT:</b> <span style="color:blue; font-weight:bold">KALOG</span>     </div>     </div>`)[0];
+                popup_ac49853c923b88878aa66d338c4b46e3.setContent(html_be3a3a7d80f7eadd1135c6c748b30930);
+            
+        
+
+        marker_5cefe03a08f02ca68716c126629c34bb.bindPopup(popup_ac49853c923b88878aa66d338c4b46e3)
+        ;
+
+        
+    
+    
+            marker_5cefe03a08f02ca68716c126629c34bb.bindTooltip(
+                `<div>
+                     RS Mitra Keluarga Depok (KALOG)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5cefe03a08f02ca68716c126629c34bb.setIcon(icon_db7a898cc9d2ca2f850e34d05a4d44d2);
+            
+    
+            var marker_7f9f7ff4542f6571395a629847a44864 = L.marker(
+                [-7.2652, 112.6983],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_91342c192b467173a4117183e9a090d3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_877276d3a8a0346a7cf1957460d39e9f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_14ac7531ec7f191521bb4d06d2ec2d8c = $(`<div id="html_14ac7531ec7f191521bb4d06d2ec2d8c" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Mitra Keluarga Surabaya</h4>         <hr>         <b>Kota:</b> SURABAYA<br>         <b>Kec:</b> Sukomanunggal<br>         <b>Jarak:</b> 0,9 KM<br>         <b>PT:</b> <span style="color:blue; font-weight:bold">KALOG</span>     </div>     </div>`)[0];
+                popup_877276d3a8a0346a7cf1957460d39e9f.setContent(html_14ac7531ec7f191521bb4d06d2ec2d8c);
+            
+        
+
+        marker_7f9f7ff4542f6571395a629847a44864.bindPopup(popup_877276d3a8a0346a7cf1957460d39e9f)
+        ;
+
+        
+    
+    
+            marker_7f9f7ff4542f6571395a629847a44864.bindTooltip(
+                `<div>
+                     RS Mitra Keluarga Surabaya (KALOG)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7f9f7ff4542f6571395a629847a44864.setIcon(icon_91342c192b467173a4117183e9a090d3);
+            
+    
+            var marker_414985fcf55f407511af4fa55c304f46 = L.marker(
+                [-6.1783, 106.6319],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_cc0fe822a886a8519e0a270f639605fe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8599f716b7dbd3c9336ff93b75d38fa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_36a487c6f6ebf30ee8f3829e29430a5e = $(`<div id="html_36a487c6f6ebf30ee8f3829e29430a5e" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS EMC Tangerang</h4>         <hr>         <b>Kota:</b> JAKARTA (TANGERANG)<br>         <b>Kec:</b> Tangerang<br>         <b>Jarak:</b> 3,9 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_f8599f716b7dbd3c9336ff93b75d38fa.setContent(html_36a487c6f6ebf30ee8f3829e29430a5e);
+            
+        
+
+        marker_414985fcf55f407511af4fa55c304f46.bindPopup(popup_f8599f716b7dbd3c9336ff93b75d38fa)
+        ;
+
+        
+    
+    
+            marker_414985fcf55f407511af4fa55c304f46.bindTooltip(
+                `<div>
+                     RS EMC Tangerang (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_414985fcf55f407511af4fa55c304f46.setIcon(icon_cc0fe822a886a8519e0a270f639605fe);
+            
+    
+            var marker_03bbb084281157e429efce68830ef8c3 = L.marker(
+                [-6.2366, 107.5645],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_51816b74ccbfc26e85ebce3ced5cc63f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3139d46e65a9a63ee042ae0b6c271d53 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_371c997400b5daf5b14d31892bc8199a = $(`<div id="html_371c997400b5daf5b14d31892bc8199a" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik Graha Medis Cilamaya</h4>         <hr>         <b>Kota:</b> KARAWANG<br>         <b>Kec:</b> Cilamaya Wetan<br>         <b>Jarak:</b> 0,9 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_3139d46e65a9a63ee042ae0b6c271d53.setContent(html_371c997400b5daf5b14d31892bc8199a);
+            
+        
+
+        marker_03bbb084281157e429efce68830ef8c3.bindPopup(popup_3139d46e65a9a63ee042ae0b6c271d53)
+        ;
+
+        
+    
+    
+            marker_03bbb084281157e429efce68830ef8c3.bindTooltip(
+                `<div>
+                     Klinik Graha Medis Cilamaya (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_03bbb084281157e429efce68830ef8c3.setIcon(icon_51816b74ccbfc26e85ebce3ced5cc63f);
+            
+    
+            var marker_5f1dc5e712f0b8adf2168d02feb8ae72 = L.marker(
+                [-6.195, 106.643],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_47831c11068f81a45a0788de577bea3f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90d8e1e4acb71e87ed879475881675e8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_496f0b62a398de8a7ad444a5f76a16ef = $(`<div id="html_496f0b62a398de8a7ad444a5f76a16ef" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Apotek KF 0296 Modernland</h4>         <hr>         <b>Kota:</b> JAKARTA (TANGERANG)<br>         <b>Kec:</b> Kelapa Indah<br>         <b>Jarak:</b> 1,2 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_90d8e1e4acb71e87ed879475881675e8.setContent(html_496f0b62a398de8a7ad444a5f76a16ef);
+            
+        
+
+        marker_5f1dc5e712f0b8adf2168d02feb8ae72.bindPopup(popup_90d8e1e4acb71e87ed879475881675e8)
+        ;
+
+        
+    
+    
+            marker_5f1dc5e712f0b8adf2168d02feb8ae72.bindTooltip(
+                `<div>
+                     Apotek KF 0296 Modernland (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5f1dc5e712f0b8adf2168d02feb8ae72.setIcon(icon_47831c11068f81a45a0788de577bea3f);
+            
+    
+            var marker_05b4094d1ab37f489f8aa59f287f70f0 = L.marker(
+                [-6.3424, 106.7386],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_f5c25425df464e1a0f2907dcdfc93f26 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_471438d56ffe156d510177da48ad7809 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_057149af327582e5becb752e209078c0 = $(`<div id="html_057149af327582e5becb752e209078c0" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik KF.0296 - Modernland</h4>         <hr>         <b>Kota:</b> JAKARTA (TANGSEL)<br>         <b>Kec:</b> Pamulang<br>         <b>Jarak:</b> 26,2 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_471438d56ffe156d510177da48ad7809.setContent(html_057149af327582e5becb752e209078c0);
+            
+        
+
+        marker_05b4094d1ab37f489f8aa59f287f70f0.bindPopup(popup_471438d56ffe156d510177da48ad7809)
+        ;
+
+        
+    
+    
+            marker_05b4094d1ab37f489f8aa59f287f70f0.bindTooltip(
+                `<div>
+                     Klinik KF.0296 - Modernland (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_05b4094d1ab37f489f8aa59f287f70f0.setIcon(icon_f5c25425df464e1a0f2907dcdfc93f26);
+            
+    
+            var marker_db815021d9fc89a4e4864e32834c3cf8 = L.marker(
+                [-6.3424, 106.7386],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_67f66bbb730ae5beeed8bed3f89f0478 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3875e1824b477c1b6ce1404e6c0e1d7f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e30a4ca4a83310705abfcde9d90cddc1 = $(`<div id="html_e30a4ca4a83310705abfcde9d90cddc1" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RSIA Buah Hati Pamulang</h4>         <hr>         <b>Kota:</b> JAKARTA (TANGSEL)<br>         <b>Kec:</b> Pamulang<br>         <b>Jarak:</b> 1,9 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_3875e1824b477c1b6ce1404e6c0e1d7f.setContent(html_e30a4ca4a83310705abfcde9d90cddc1);
+            
+        
+
+        marker_db815021d9fc89a4e4864e32834c3cf8.bindPopup(popup_3875e1824b477c1b6ce1404e6c0e1d7f)
+        ;
+
+        
+    
+    
+            marker_db815021d9fc89a4e4864e32834c3cf8.bindTooltip(
+                `<div>
+                     RSIA Buah Hati Pamulang (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_db815021d9fc89a4e4864e32834c3cf8.setIcon(icon_67f66bbb730ae5beeed8bed3f89f0478);
+            
+    
+            var marker_df560982419209a733108e4ca28d1905 = L.marker(
+                [-6.1906, 106.897],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_7cfed803f4d221b5439e0d3b45d5e122 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_21665130ecd3aa97730ae16639b932cb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ca87a6a9a46588aeb12a13ef9dcfd1ce = $(`<div id="html_ca87a6a9a46588aeb12a13ef9dcfd1ce" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Columbia Asia Pulomas</h4>         <hr>         <b>Kota:</b> JAKARTA<br>         <b>Kec:</b> Pulo Gadung<br>         <b>Jarak:</b> 1,4 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_21665130ecd3aa97730ae16639b932cb.setContent(html_ca87a6a9a46588aeb12a13ef9dcfd1ce);
+            
+        
+
+        marker_df560982419209a733108e4ca28d1905.bindPopup(popup_21665130ecd3aa97730ae16639b932cb)
+        ;
+
+        
+    
+    
+            marker_df560982419209a733108e4ca28d1905.bindTooltip(
+                `<div>
+                     RS Columbia Asia Pulomas (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_df560982419209a733108e4ca28d1905.setIcon(icon_7cfed803f4d221b5439e0d3b45d5e122);
+            
+    
+            var marker_e6e50de9dddcc227b98ea5b4495d5d3c = L.marker(
+                [3.5786, 98.6866],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_5827c16c54ee30c60146b5087cdf714b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cecb06b64ab37667d2ea2f127e5a7cd1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_37563ad9808353021460fd9e94dcc282 = $(`<div id="html_37563ad9808353021460fd9e94dcc282" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RSIA Stella Maris Medan</h4>         <hr>         <b>Kota:</b> MEDAN<br>         <b>Kec:</b> Medan Maimun<br>         <b>Jarak:</b> 1,6 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_cecb06b64ab37667d2ea2f127e5a7cd1.setContent(html_37563ad9808353021460fd9e94dcc282);
+            
+        
+
+        marker_e6e50de9dddcc227b98ea5b4495d5d3c.bindPopup(popup_cecb06b64ab37667d2ea2f127e5a7cd1)
+        ;
+
+        
+    
+    
+            marker_e6e50de9dddcc227b98ea5b4495d5d3c.bindTooltip(
+                `<div>
+                     RSIA Stella Maris Medan (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e6e50de9dddcc227b98ea5b4495d5d3c.setIcon(icon_5827c16c54ee30c60146b5087cdf714b);
+            
+    
+            var marker_37b04bc5e8dd8e045f7c4908044ea5bd = L.marker(
+                [3.6074, 98.7225],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_d7a97f0adeb7fd6e5fe55359cff37060 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1af5a418a5a9ef56c37dd449866e687c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1c5cd7f5313b9e892c933ee96e3b14bc = $(`<div id="html_1c5cd7f5313b9e892c933ee96e3b14bc" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Columbia Asia Aksara</h4>         <hr>         <b>Kota:</b> MEDAN<br>         <b>Kec:</b> Medan Tembung<br>         <b>Jarak:</b> 0,6 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_1af5a418a5a9ef56c37dd449866e687c.setContent(html_1c5cd7f5313b9e892c933ee96e3b14bc);
+            
+        
+
+        marker_37b04bc5e8dd8e045f7c4908044ea5bd.bindPopup(popup_1af5a418a5a9ef56c37dd449866e687c)
+        ;
+
+        
+    
+    
+            marker_37b04bc5e8dd8e045f7c4908044ea5bd.bindTooltip(
+                `<div>
+                     RS Columbia Asia Aksara (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_37b04bc5e8dd8e045f7c4908044ea5bd.setIcon(icon_d7a97f0adeb7fd6e5fe55359cff37060);
+            
+    
+            var marker_e2ceb15abab5696b0f1d825e613739f5 = L.marker(
+                [3.5936, 98.6636],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_f9dd763a27215e7c4c689051513c7b5d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c331b0e3f2161201113aabef6deb49ae = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_14136e6cebbc3947f6daf78cfa76d7fe = $(`<div id="html_14136e6cebbc3947f6daf78cfa76d7fe" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Columbia Asia Medan</h4>         <hr>         <b>Kota:</b> MEDAN<br>         <b>Kec:</b> Medan Petisah<br>         <b>Jarak:</b> 2,6 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_c331b0e3f2161201113aabef6deb49ae.setContent(html_14136e6cebbc3947f6daf78cfa76d7fe);
+            
+        
+
+        marker_e2ceb15abab5696b0f1d825e613739f5.bindPopup(popup_c331b0e3f2161201113aabef6deb49ae)
+        ;
+
+        
+    
+    
+            marker_e2ceb15abab5696b0f1d825e613739f5.bindTooltip(
+                `<div>
+                     RS Columbia Asia Medan (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e2ceb15abab5696b0f1d825e613739f5.setIcon(icon_f9dd763a27215e7c4c689051513c7b5d);
+            
+    
+            var marker_8e1664e3fd3a0df0bd3343979d22793e = L.marker(
+                [-7.7947, 110.3323],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_d79f3da295a43e35f275c3b4572d60d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b9b87325c97b0e2a6f249146ec49a938 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_49ff93dd8164885a89fac67f4432b908 = $(`<div id="html_49ff93dd8164885a89fac67f4432b908" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik Utama Syaify Dental</h4>         <hr>         <b>Kota:</b> YOGYAKARTA<br>         <b>Kec:</b> Gamping<br>         <b>Jarak:</b> 4,9 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_b9b87325c97b0e2a6f249146ec49a938.setContent(html_49ff93dd8164885a89fac67f4432b908);
+            
+        
+
+        marker_8e1664e3fd3a0df0bd3343979d22793e.bindPopup(popup_b9b87325c97b0e2a6f249146ec49a938)
+        ;
+
+        
+    
+    
+            marker_8e1664e3fd3a0df0bd3343979d22793e.bindTooltip(
+                `<div>
+                     Klinik Utama Syaify Dental (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8e1664e3fd3a0df0bd3343979d22793e.setIcon(icon_d79f3da295a43e35f275c3b4572d60d2);
+            
+    
+            var marker_573ed390b81008122fe4c233a861c771 = L.marker(
+                [-7.7813, 110.3644],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_6da201ae5c5e93341ae62a26dbc9ac9a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2dd7f7b966543d2220beb7c2554e20e4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a3c8f83b87defe87304a01ec1d8366fd = $(`<div id="html_a3c8f83b87defe87304a01ec1d8366fd" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik Prodia Mangkubumi</h4>         <hr>         <b>Kota:</b> YOGYAKARTA<br>         <b>Kec:</b> Jetis<br>         <b>Jarak:</b> 1,3 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_2dd7f7b966543d2220beb7c2554e20e4.setContent(html_a3c8f83b87defe87304a01ec1d8366fd);
+            
+        
+
+        marker_573ed390b81008122fe4c233a861c771.bindPopup(popup_2dd7f7b966543d2220beb7c2554e20e4)
+        ;
+
+        
+    
+    
+            marker_573ed390b81008122fe4c233a861c771.bindTooltip(
+                `<div>
+                     Klinik Prodia Mangkubumi (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_573ed390b81008122fe4c233a861c771.setIcon(icon_6da201ae5c5e93341ae62a26dbc9ac9a);
+            
+    
+            var marker_ce2f4b7e2de45c99eec0ef51eb486dae = L.marker(
+                [-6.8926, 109.6582],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_1ff32c5971d57b0c4b4877ae4109c15f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_25831716c985503aa0b0197aa526a1db = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_30af3bf2da02537b21c1d8373b9c990a = $(`<div id="html_30af3bf2da02537b21c1d8373b9c990a" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Anugerah Pekalongan</h4>         <hr>         <b>Kota:</b> PEKALONGAN<br>         <b>Kec:</b> Pekalongan Barat<br>         <b>Jarak:</b> 3,0 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_25831716c985503aa0b0197aa526a1db.setContent(html_30af3bf2da02537b21c1d8373b9c990a);
+            
+        
+
+        marker_ce2f4b7e2de45c99eec0ef51eb486dae.bindPopup(popup_25831716c985503aa0b0197aa526a1db)
+        ;
+
+        
+    
+    
+            marker_ce2f4b7e2de45c99eec0ef51eb486dae.bindTooltip(
+                `<div>
+                     RS Anugerah Pekalongan (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ce2f4b7e2de45c99eec0ef51eb486dae.setIcon(icon_1ff32c5971d57b0c4b4877ae4109c15f);
+            
+    
+            var marker_7df8f5f42da47752c3a4e7cb766aecbc = L.marker(
+                [-6.8992, 109.6636],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_cef4802047a867fa508e1ede1cb85aee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_afcc2c767b0443cc9699f0b6d41d2310 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_08319d1f9476bcaa09b630dd1fd3d49c = $(`<div id="html_08319d1f9476bcaa09b630dd1fd3d49c" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Hermina Pekalongan</h4>         <hr>         <b>Kota:</b> PEKALONGAN<br>         <b>Kec:</b> Podosugih<br>         <b>Jarak:</b> 1,7 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_afcc2c767b0443cc9699f0b6d41d2310.setContent(html_08319d1f9476bcaa09b630dd1fd3d49c);
+            
+        
+
+        marker_7df8f5f42da47752c3a4e7cb766aecbc.bindPopup(popup_afcc2c767b0443cc9699f0b6d41d2310)
+        ;
+
+        
+    
+    
+            marker_7df8f5f42da47752c3a4e7cb766aecbc.bindTooltip(
+                `<div>
+                     RS Hermina Pekalongan (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7df8f5f42da47752c3a4e7cb766aecbc.setIcon(icon_cef4802047a867fa508e1ede1cb85aee);
+            
+    
+            var marker_2794dc4e2f0e892f078b65d1d527a199 = L.marker(
+                [-6.9113, 109.7347],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_5342477f53525bc0791e4908f234a488 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fcec816924a054b97c4302b68a2b21e7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_549573dd97e951b7084902129eb4f782 = $(`<div id="html_549573dd97e951b7084902129eb4f782" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Qolbu Insan Mulya (QIM)</h4>         <hr>         <b>Kota:</b> BATANG<br>         <b>Kec:</b> Batang<br>         <b>Jarak:</b> 17,0 KM<br>         <b>PT:</b> <span style="color:red; font-weight:bold">RAILINK</span>     </div>     </div>`)[0];
+                popup_fcec816924a054b97c4302b68a2b21e7.setContent(html_549573dd97e951b7084902129eb4f782);
+            
+        
+
+        marker_2794dc4e2f0e892f078b65d1d527a199.bindPopup(popup_fcec816924a054b97c4302b68a2b21e7)
+        ;
+
+        
+    
+    
+            marker_2794dc4e2f0e892f078b65d1d527a199.bindTooltip(
+                `<div>
+                     RS Qolbu Insan Mulya (QIM) (RAILINK)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2794dc4e2f0e892f078b65d1d527a199.setIcon(icon_5342477f53525bc0791e4908f234a488);
+            
+    
+            var marker_974e0016806ee71e7a0343079992649e = L.marker(
+                [-6.1873, 106.8433],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_bddf75a598a8b788daee8c9c51491b7f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d4711f1b16e5d4f8ef866695d2f4d716 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_913baea11af34a538f6092862dd6e0c9 = $(`<div id="html_913baea11af34a538f6092862dd6e0c9" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik Gigi KF 2 Senen</h4>         <hr>         <b>Kota:</b> JAKARTA<br>         <b>Kec:</b> Senen<br>         <b>Jarak:</b> 3,2 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_d4711f1b16e5d4f8ef866695d2f4d716.setContent(html_913baea11af34a538f6092862dd6e0c9);
+            
+        
+
+        marker_974e0016806ee71e7a0343079992649e.bindPopup(popup_d4711f1b16e5d4f8ef866695d2f4d716)
+        ;
+
+        
+    
+    
+            marker_974e0016806ee71e7a0343079992649e.bindTooltip(
+                `<div>
+                     Klinik Gigi KF 2 Senen (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_974e0016806ee71e7a0343079992649e.setIcon(icon_bddf75a598a8b788daee8c9c51491b7f);
+            
+    
+            var marker_3e09cd7966eb9804194c317804be40f3 = L.marker(
+                [-6.1953, 106.8329],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_d0f1f02ff58e79a00d69c3ac95b05d13 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_09c95a49af3006cd01987fa906859294 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1fbdd317b2b42499969b6b777140ad00 = $(`<div id="html_1fbdd317b2b42499969b6b777140ad00" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik Gigi KF 5 Cikini</h4>         <hr>         <b>Kota:</b> JAKARTA<br>         <b>Kec:</b> Menteng<br>         <b>Jarak:</b> 0,7 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_09c95a49af3006cd01987fa906859294.setContent(html_1fbdd317b2b42499969b6b777140ad00);
+            
+        
+
+        marker_3e09cd7966eb9804194c317804be40f3.bindPopup(popup_09c95a49af3006cd01987fa906859294)
+        ;
+
+        
+    
+    
+            marker_3e09cd7966eb9804194c317804be40f3.bindTooltip(
+                `<div>
+                     Klinik Gigi KF 5 Cikini (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3e09cd7966eb9804194c317804be40f3.setIcon(icon_d0f1f02ff58e79a00d69c3ac95b05d13);
+            
+    
+            var marker_0f0032da1c7041b16676303256a7308f = L.marker(
+                [-2.9567, 104.7397],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_77852a9ea828b1b25d703769f44d2a71 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2b950f0110f7e012e6ef455e819b30a9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_251fe0d36db721ec8ef9beecaff7bd8c = $(`<div id="html_251fe0d36db721ec8ef9beecaff7bd8c" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik Nayaka 02</h4>         <hr>         <b>Kota:</b> PALEMBANG<br>         <b>Kec:</b> Kemuning<br>         <b>Jarak:</b> 0,9 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_2b950f0110f7e012e6ef455e819b30a9.setContent(html_251fe0d36db721ec8ef9beecaff7bd8c);
+            
+        
+
+        marker_0f0032da1c7041b16676303256a7308f.bindPopup(popup_2b950f0110f7e012e6ef455e819b30a9)
+        ;
+
+        
+    
+    
+            marker_0f0032da1c7041b16676303256a7308f.bindTooltip(
+                `<div>
+                     Klinik Nayaka 02 (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0f0032da1c7041b16676303256a7308f.setIcon(icon_77852a9ea828b1b25d703769f44d2a71);
+            
+    
+            var marker_8de39e1bf0634d85fd22fb015bd5bdae = L.marker(
+                [-6.9069, 107.62],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_8f400be1446145047a973259fac2a12f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1c796bd3fc7cd7b53e688a18c71e1aee = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_12ba991bd3d8a0e29aaf3015cb82a57d = $(`<div id="html_12ba991bd3d8a0e29aaf3015cb82a57d" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik Gigi KF 51 Hident</h4>         <hr>         <b>Kota:</b> BANDUNG<br>         <b>Kec:</b> Bandung Wetan<br>         <b>Jarak:</b> 0,9 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_1c796bd3fc7cd7b53e688a18c71e1aee.setContent(html_12ba991bd3d8a0e29aaf3015cb82a57d);
+            
+        
+
+        marker_8de39e1bf0634d85fd22fb015bd5bdae.bindPopup(popup_1c796bd3fc7cd7b53e688a18c71e1aee)
+        ;
+
+        
+    
+    
+            marker_8de39e1bf0634d85fd22fb015bd5bdae.bindTooltip(
+                `<div>
+                     Klinik Gigi KF 51 Hident (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8de39e1bf0634d85fd22fb015bd5bdae.setIcon(icon_8f400be1446145047a973259fac2a12f);
+            
+    
+            var marker_cb09bdfc0ff0334e65f01276807f0218 = L.marker(
+                [-6.9818, 110.4223],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_74034d31513e67918bf127a2e9414a91 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a94f273642d1980699f9bc747d5043c1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a2c5386c90c99f2062c0f638aefd186c = $(`<div id="html_a2c5386c90c99f2062c0f638aefd186c" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik Gigi Prima Medika</h4>         <hr>         <b>Kota:</b> SEMARANG<br>         <b>Kec:</b> Semarang Tengah<br>         <b>Jarak:</b> 2,2 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_a94f273642d1980699f9bc747d5043c1.setContent(html_a2c5386c90c99f2062c0f638aefd186c);
+            
+        
+
+        marker_cb09bdfc0ff0334e65f01276807f0218.bindPopup(popup_a94f273642d1980699f9bc747d5043c1)
+        ;
+
+        
+    
+    
+            marker_cb09bdfc0ff0334e65f01276807f0218.bindTooltip(
+                `<div>
+                     Klinik Gigi Prima Medika (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cb09bdfc0ff0334e65f01276807f0218.setIcon(icon_74034d31513e67918bf127a2e9414a91);
+            
+    
+            var marker_3f6709c58840940166379f72fedf7530 = L.marker(
+                [-7.4243, 109.2523],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_3e4bef874d90d172e6de1aefb9a7aee3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1f0314c474931c6a4cca36c4db651b12 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_34e02d199e6d475168769d06e236ed36 = $(`<div id="html_34e02d199e6d475168769d06e236ed36" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik PMI Cab Banyumas</h4>         <hr>         <b>Kota:</b> PURWOKERTO<br>         <b>Kec:</b> Purwokerto Tim<br>         <b>Jarak:</b> 0,7 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_1f0314c474931c6a4cca36c4db651b12.setContent(html_34e02d199e6d475168769d06e236ed36);
+            
+        
+
+        marker_3f6709c58840940166379f72fedf7530.bindPopup(popup_1f0314c474931c6a4cca36c4db651b12)
+        ;
+
+        
+    
+    
+            marker_3f6709c58840940166379f72fedf7530.bindTooltip(
+                `<div>
+                     Klinik PMI Cab Banyumas (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3f6709c58840940166379f72fedf7530.setIcon(icon_3e4bef874d90d172e6de1aefb9a7aee3);
+            
+    
+            var marker_39436454237457d8f5703c5ddca811eb = L.marker(
+                [-6.2941, 106.7562],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_7839bcf819450e3ad60f669fb667864e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_85dca421a47ef40182a619866ccebb95 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2643d4b7ce31e3e2dd5de28af04353f7 = $(`<div id="html_2643d4b7ce31e3e2dd5de28af04353f7" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik Gigi Alobelo</h4>         <hr>         <b>Kota:</b> JAKARTA (TANGSEL)<br>         <b>Kec:</b> Ciputat Timur<br>         <b>Jarak:</b> 2,0 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_85dca421a47ef40182a619866ccebb95.setContent(html_2643d4b7ce31e3e2dd5de28af04353f7);
+            
+        
+
+        marker_39436454237457d8f5703c5ddca811eb.bindPopup(popup_85dca421a47ef40182a619866ccebb95)
+        ;
+
+        
+    
+    
+            marker_39436454237457d8f5703c5ddca811eb.bindTooltip(
+                `<div>
+                     Klinik Gigi Alobelo (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_39436454237457d8f5703c5ddca811eb.setIcon(icon_7839bcf819450e3ad60f669fb667864e);
+            
+    
+            var marker_c31cf4d2db99135f4974f921ce66341f = L.marker(
+                [-6.9142, 107.576],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_79251902ea6e9cdced52904abc167f73 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a53c963adc41e535b5452128cb6a765c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f6ab22770d8e040cce8c65f1d6df7077 = $(`<div id="html_f6ab22770d8e040cce8c65f1d6df7077" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik Gigi Elim</h4>         <hr>         <b>Kota:</b> BANDUNG<br>         <b>Kec:</b> Andir<br>         <b>Jarak:</b> 3,3 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_a53c963adc41e535b5452128cb6a765c.setContent(html_f6ab22770d8e040cce8c65f1d6df7077);
+            
+        
+
+        marker_c31cf4d2db99135f4974f921ce66341f.bindPopup(popup_a53c963adc41e535b5452128cb6a765c)
+        ;
+
+        
+    
+    
+            marker_c31cf4d2db99135f4974f921ce66341f.bindTooltip(
+                `<div>
+                     Klinik Gigi Elim (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c31cf4d2db99135f4974f921ce66341f.setIcon(icon_79251902ea6e9cdced52904abc167f73);
+            
+    
+            var marker_56d7bb2b994b989eacc34b3c8c44329a = L.marker(
+                [-6.2483, 106.7797],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_187edc10ca38d5c93fdd68844a31b3d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d914697eff6e26920b35573f6e85d86f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6edbd45f4ad557dbcff7b6cca1aebd06 = $(`<div id="html_6edbd45f4ad557dbcff7b6cca1aebd06" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Klinik Gigi KF OSHCS</h4>         <hr>         <b>Kota:</b> JAKARTA<br>         <b>Kec:</b> Kebayoran Lama<br>         <b>Jarak:</b> 2,7 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_d914697eff6e26920b35573f6e85d86f.setContent(html_6edbd45f4ad557dbcff7b6cca1aebd06);
+            
+        
+
+        marker_56d7bb2b994b989eacc34b3c8c44329a.bindPopup(popup_d914697eff6e26920b35573f6e85d86f)
+        ;
+
+        
+    
+    
+            marker_56d7bb2b994b989eacc34b3c8c44329a.bindTooltip(
+                `<div>
+                     Klinik Gigi KF OSHCS (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_56d7bb2b994b989eacc34b3c8c44329a.setIcon(icon_187edc10ca38d5c93fdd68844a31b3d7);
+            
+    
+            var marker_7b473d7f6af00dd603af6c05be7e8638 = L.marker(
+                [-6.886, 107.6151],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_8a0f7b8bb0389495da9f54cbe9527d13 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cc4580342cf1f30739b395ef7144e3ac = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_760b553985aa06581ce1d38859784dcc = $(`<div id="html_760b553985aa06581ce1d38859784dcc" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Santo Boromeus</h4>         <hr>         <b>Kota:</b> BANDUNG<br>         <b>Kec:</b> Coblong<br>         <b>Jarak:</b> 1,0 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_cc4580342cf1f30739b395ef7144e3ac.setContent(html_760b553985aa06581ce1d38859784dcc);
+            
+        
+
+        marker_7b473d7f6af00dd603af6c05be7e8638.bindPopup(popup_cc4580342cf1f30739b395ef7144e3ac)
+        ;
+
+        
+    
+    
+            marker_7b473d7f6af00dd603af6c05be7e8638.bindTooltip(
+                `<div>
+                     RS Santo Boromeus (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7b473d7f6af00dd603af6c05be7e8638.setIcon(icon_8a0f7b8bb0389495da9f54cbe9527d13);
+            
+    
+            var marker_73f53ce55152d03efae7a7ab5aabb747 = L.marker(
+                [-6.1953, 106.8329],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_190999d933a704d851bb10904d4b2fb6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4ef190da0e41436fdacceffd1114dca1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a71fc7a04e1050626f9819eba936c76a = $(`<div id="html_a71fc7a04e1050626f9819eba936c76a" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Abdi Waluyo</h4>         <hr>         <b>Kota:</b> JAKARTA<br>         <b>Kec:</b> Menteng<br>         <b>Jarak:</b> 2,7 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_4ef190da0e41436fdacceffd1114dca1.setContent(html_a71fc7a04e1050626f9819eba936c76a);
+            
+        
+
+        marker_73f53ce55152d03efae7a7ab5aabb747.bindPopup(popup_4ef190da0e41436fdacceffd1114dca1)
+        ;
+
+        
+    
+    
+            marker_73f53ce55152d03efae7a7ab5aabb747.bindTooltip(
+                `<div>
+                     RS Abdi Waluyo (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_73f53ce55152d03efae7a7ab5aabb747.setIcon(icon_190999d933a704d851bb10904d4b2fb6);
+            
+    
+            var marker_5b088c117a13f557276d38bfcb86f1e9 = L.marker(
+                [-6.1873, 106.8433],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_256377f4712e8b43d66831c692e0df7e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f4d78ed464a9d402c8b54effc9de767f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_08fde0e290485f77e4aa29cb7f9c10fd = $(`<div id="html_08fde0e290485f77e4aa29cb7f9c10fd" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS St Carolus</h4>         <hr>         <b>Kota:</b> JAKARTA<br>         <b>Kec:</b> Senen<br>         <b>Jarak:</b> 1,1 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_f4d78ed464a9d402c8b54effc9de767f.setContent(html_08fde0e290485f77e4aa29cb7f9c10fd);
+            
+        
+
+        marker_5b088c117a13f557276d38bfcb86f1e9.bindPopup(popup_f4d78ed464a9d402c8b54effc9de767f)
+        ;
+
+        
+    
+    
+            marker_5b088c117a13f557276d38bfcb86f1e9.bindTooltip(
+                `<div>
+                     RS St Carolus (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5b088c117a13f557276d38bfcb86f1e9.setIcon(icon_256377f4712e8b43d66831c692e0df7e);
+            
+    
+            var marker_d8bbe6d7d14688314c38367ef4464557 = L.marker(
+                [-8.1793, 113.6881],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_181946f46bfbe10f0a26d1a11b83e058 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5165ada961752d9600cbcc4caeae5fd2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e1c5632da01f482a7cc29b616c993e45 = $(`<div id="html_e1c5632da01f482a7cc29b616c993e45" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">Siloam Hospitals Jember</h4>         <hr>         <b>Kota:</b> JEMBER<br>         <b>Kec:</b> Kaliwates<br>         <b>Jarak:</b> 5,1 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_5165ada961752d9600cbcc4caeae5fd2.setContent(html_e1c5632da01f482a7cc29b616c993e45);
+            
+        
+
+        marker_d8bbe6d7d14688314c38367ef4464557.bindPopup(popup_5165ada961752d9600cbcc4caeae5fd2)
+        ;
+
+        
+    
+    
+            marker_d8bbe6d7d14688314c38367ef4464557.bindTooltip(
+                `<div>
+                     Siloam Hospitals Jember (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d8bbe6d7d14688314c38367ef4464557.setIcon(icon_181946f46bfbe10f0a26d1a11b83e058);
+            
+    
+            var marker_a2bfe96afbac7a40448f9060b16c29ef = L.marker(
+                [-6.1873, 106.8433],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_b8bc93dcfc4905f84bc1e116fb0bebba = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ee36a53c14cc654f08d613fbc3da10b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2fe3017142436d937767806ffe2e7f0a = $(`<div id="html_2fe3017142436d937767806ffe2e7f0a" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RSPAD Gatot Soebroto</h4>         <hr>         <b>Kota:</b> JAKARTA<br>         <b>Kec:</b> Senen<br>         <b>Jarak:</b> 2,8 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_9ee36a53c14cc654f08d613fbc3da10b.setContent(html_2fe3017142436d937767806ffe2e7f0a);
+            
+        
+
+        marker_a2bfe96afbac7a40448f9060b16c29ef.bindPopup(popup_9ee36a53c14cc654f08d613fbc3da10b)
+        ;
+
+        
+    
+    
+            marker_a2bfe96afbac7a40448f9060b16c29ef.bindTooltip(
+                `<div>
+                     RSPAD Gatot Soebroto (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a2bfe96afbac7a40448f9060b16c29ef.setIcon(icon_b8bc93dcfc4905f84bc1e116fb0bebba);
+            
+    
+            var marker_42beca6be4965388a07c66847d20f04f = L.marker(
+                [-6.2694, 107.0069],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_a5a1b60d11b4f3b78c013ec2705741d6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_711272c68476957e278a637fe454ca21 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ce3214300205ab37917b626132653f57 = $(`<div id="html_ce3214300205ab37917b626132653f57" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Mitra Keluarga Bekasi</h4>         <hr>         <b>Kota:</b> BEKASI<br>         <b>Kec:</b> Rawalumbu<br>         <b>Jarak:</b> 4,6 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_711272c68476957e278a637fe454ca21.setContent(html_ce3214300205ab37917b626132653f57);
+            
+        
+
+        marker_42beca6be4965388a07c66847d20f04f.bindPopup(popup_711272c68476957e278a637fe454ca21)
+        ;
+
+        
+    
+    
+            marker_42beca6be4965388a07c66847d20f04f.bindTooltip(
+                `<div>
+                     RS Mitra Keluarga Bekasi (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_42beca6be4965388a07c66847d20f04f.setIcon(icon_a5a1b60d11b4f3b78c013ec2705741d6);
+            
+    
+            var marker_cdedaad6d484c3da12b8496478e69cb4 = L.marker(
+                [-6.2929, 106.7972],
+                {
+}
+            ).addTo(map_2d68168b234f9fbf4f5e9d5781822787);
+        
+    
+            var icon_de9d3f978b4354e63a5012390cac2b9d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_34c70ac7301b253fffdff3c969a57c81 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a2bbac4ccb2f7cd435415c6bd9e39f0d = $(`<div id="html_a2bbac4ccb2f7cd435415c6bd9e39f0d" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 200px;">         <h4 style="margin-bottom:5px;">RS Mayapada Hospital</h4>         <hr>         <b>Kota:</b> JAKARTA<br>         <b>Kec:</b> Cilandak<br>         <b>Jarak:</b> 3,3 KM<br>         <b>PT:</b> <span style="color:green; font-weight:bold">KAPM</span>     </div>     </div>`)[0];
+                popup_34c70ac7301b253fffdff3c969a57c81.setContent(html_a2bbac4ccb2f7cd435415c6bd9e39f0d);
+            
+        
+
+        marker_cdedaad6d484c3da12b8496478e69cb4.bindPopup(popup_34c70ac7301b253fffdff3c969a57c81)
+        ;
+
+        
+    
+    
+            marker_cdedaad6d484c3da12b8496478e69cb4.bindTooltip(
+                `<div>
+                     RS Mayapada Hospital (KAPM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cdedaad6d484c3da12b8496478e69cb4.setIcon(icon_de9d3f978b4354e63a5012390cac2b9d);
+            
+</script>
+</html>
